@@ -1,0 +1,45 @@
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+nupkg/
+
+# Visual Studio Code
+.vscode
+
+# Rider
+.idea
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Visual Studio 2015
+.vs/
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/DesignTimeBuild/.dtbcache.v2
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/FileContentIndex/3c7d1e4c-4974-4033-84e7-0eef5e04f3a7.vsidx
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/FileContentIndex/08d50be0-cbb5-4123-96f1-cfe3c09aff8b.vsidx
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/FileContentIndex/64e82216-be58-44c9-929c-d88d36c479a3.vsidx
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/FileContentIndex/89da35c3-08bd-4be4-9f35-b36652465422.vsidx
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/FileContentIndex/ad0274ad-7846-44c4-9be8-f22eade2c258.vsidx
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/FileContentIndex/da37852b-2fc9-46c4-90ce-9eb5ae7aa938.vsidx
+Telegalsa-ServerSide/.vs/Telegalsa-ServerSide/v17/.suo
